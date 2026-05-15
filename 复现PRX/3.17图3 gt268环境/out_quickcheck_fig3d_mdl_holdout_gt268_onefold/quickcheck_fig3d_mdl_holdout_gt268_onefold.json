@@ -1,0 +1,583 @@
+{
+  "data_path": "/Users/yuanxianglai/PycharmProjects/Exercise/复现PRX/3.2图3/votes_2007_2010_cleaned_N623_M619.npz",
+  "shape": [
+    623,
+    619
+  ],
+  "unique_values": [
+    -1,
+    0,
+    1
+  ],
+  "folds": 5,
+  "fold_index": 0,
+  "seed": 1,
+  "threads": 1,
+  "sweep_niter": 4,
+  "max_outer_rounds": 30,
+  "conv_abs_delta": 0.0001,
+  "stall_rounds": 3,
+  "kappa": 1,
+  "results": {
+    "MDL": {
+      "method": "MDL",
+      "heldout_loglik": -65058.97549648569,
+      "train_entropy": 247935.17377088364,
+      "edges": 3048,
+      "x_categories": 3,
+      "t_categories": 1,
+      "history": [
+        {
+          "round": 1,
+          "dS": -23456.981811032772,
+          "nmoves": 44998,
+          "entropy": 315345.4782284705,
+          "edges": 200,
+          "x_categories": 32,
+          "t_categories": 1
+        },
+        {
+          "round": 2,
+          "dS": -19898.43023630164,
+          "nmoves": 36593,
+          "entropy": 295446.8476059567,
+          "edges": 431,
+          "x_categories": 69,
+          "t_categories": 1
+        },
+        {
+          "round": 3,
+          "dS": -16600.485276630454,
+          "nmoves": 54793,
+          "entropy": 278846.36232904566,
+          "edges": 655,
+          "x_categories": 97,
+          "t_categories": 1
+        },
+        {
+          "round": 4,
+          "dS": -9566.987491212562,
+          "nmoves": 45882,
+          "entropy": 269279.3748378532,
+          "edges": 871,
+          "x_categories": 95,
+          "t_categories": 1
+        },
+        {
+          "round": 5,
+          "dS": -4915.55669085746,
+          "nmoves": 45444,
+          "entropy": 264363.6713486887,
+          "edges": 1025,
+          "x_categories": 81,
+          "t_categories": 1
+        },
+        {
+          "round": 6,
+          "dS": -2972.2508181151156,
+          "nmoves": 47769,
+          "entropy": 261391.15589994277,
+          "edges": 1141,
+          "x_categories": 57,
+          "t_categories": 1
+        },
+        {
+          "round": 7,
+          "dS": -2270.8535019573333,
+          "nmoves": 51357,
+          "entropy": 259120.20442411487,
+          "edges": 1260,
+          "x_categories": 42,
+          "t_categories": 1
+        },
+        {
+          "round": 8,
+          "dS": -1700.9563228357533,
+          "nmoves": 46772,
+          "entropy": 257419.05680965353,
+          "edges": 1380,
+          "x_categories": 31,
+          "t_categories": 1
+        },
+        {
+          "round": 9,
+          "dS": -2360.886044871593,
+          "nmoves": 72718,
+          "entropy": 255058.17076496186,
+          "edges": 1506,
+          "x_categories": 13,
+          "t_categories": 1
+        },
+        {
+          "round": 10,
+          "dS": -2295.8550372249315,
+          "nmoves": 140890,
+          "entropy": 252762.3157278367,
+          "edges": 1662,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 11,
+          "dS": -961.8615787689239,
+          "nmoves": 102669,
+          "entropy": 251800.45414905823,
+          "edges": 1682,
+          "x_categories": 4,
+          "t_categories": 1
+        },
+        {
+          "round": 12,
+          "dS": -773.4911839892089,
+          "nmoves": 164552,
+          "entropy": 251026.9629650685,
+          "edges": 1812,
+          "x_categories": 4,
+          "t_categories": 1
+        },
+        {
+          "round": 13,
+          "dS": -521.8506593432926,
+          "nmoves": 181262,
+          "entropy": 250505.1123057355,
+          "edges": 1925,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 14,
+          "dS": -416.3262632913286,
+          "nmoves": 205370,
+          "entropy": 250088.78604244452,
+          "edges": 2018,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 15,
+          "dS": -337.5249584838518,
+          "nmoves": 195563,
+          "entropy": 249751.26108396036,
+          "edges": 2128,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 16,
+          "dS": -289.9750205327033,
+          "nmoves": 224463,
+          "entropy": 249461.2860634275,
+          "edges": 2195,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 17,
+          "dS": -218.91611573291453,
+          "nmoves": 206628,
+          "entropy": 249242.3699476948,
+          "edges": 2270,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 18,
+          "dS": -199.12462990374735,
+          "nmoves": 247716,
+          "entropy": 249043.24531779115,
+          "edges": 2361,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 19,
+          "dS": -193.57484916857544,
+          "nmoves": 241491,
+          "entropy": 248849.67046862285,
+          "edges": 2439,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 20,
+          "dS": -138.60426481965564,
+          "nmoves": 218808,
+          "entropy": 248711.06620380306,
+          "edges": 2510,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 21,
+          "dS": -119.20209396193815,
+          "nmoves": 259460,
+          "entropy": 248591.864109842,
+          "edges": 2580,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 22,
+          "dS": -121.04911579770908,
+          "nmoves": 337885,
+          "entropy": 248470.81499404422,
+          "edges": 2636,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 23,
+          "dS": -100.9076329019426,
+          "nmoves": 304253,
+          "entropy": 248369.9073611422,
+          "edges": 2702,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 24,
+          "dS": -89.02739643209239,
+          "nmoves": 340685,
+          "entropy": 248280.87996471007,
+          "edges": 2754,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 25,
+          "dS": -79.85414088708771,
+          "nmoves": 300059,
+          "entropy": 248201.0258238225,
+          "edges": 2806,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 26,
+          "dS": -63.00791951657499,
+          "nmoves": 371598,
+          "entropy": 248138.01790430647,
+          "edges": 2854,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 27,
+          "dS": -56.704748614159286,
+          "nmoves": 242500,
+          "entropy": 248081.3131556921,
+          "edges": 2909,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 28,
+          "dS": -53.16768427100398,
+          "nmoves": 256839,
+          "entropy": 248028.14547142142,
+          "edges": 2963,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 29,
+          "dS": -51.676809615521094,
+          "nmoves": 311969,
+          "entropy": 247976.46866180544,
+          "edges": 3010,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 30,
+          "dS": -41.294890922292495,
+          "nmoves": 330565,
+          "entropy": 247935.17377088364,
+          "edges": 3048,
+          "x_categories": 3,
+          "t_categories": 1
+        }
+      ]
+    },
+    "MDL+SBM": {
+      "method": "MDL+SBM",
+      "heldout_loglik": -65682.25876109491,
+      "train_entropy": 259823.66513948096,
+      "edges": 1394,
+      "x_categories": 3,
+      "t_categories": 1,
+      "history": [
+        {
+          "round": 1,
+          "dS": -21630.12909457752,
+          "nmoves": 44090,
+          "entropy": 317179.8770092276,
+          "edges": 172,
+          "x_categories": 36,
+          "t_categories": 1
+        },
+        {
+          "round": 2,
+          "dS": -18752.302717516723,
+          "nmoves": 38578,
+          "entropy": 298431.3076260896,
+          "edges": 355,
+          "x_categories": 72,
+          "t_categories": 1
+        },
+        {
+          "round": 3,
+          "dS": -15113.192980580325,
+          "nmoves": 57173,
+          "entropy": 283315.3397623839,
+          "edges": 546,
+          "x_categories": 93,
+          "t_categories": 1
+        },
+        {
+          "round": 4,
+          "dS": -8125.237157657738,
+          "nmoves": 77800,
+          "entropy": 275191.587607089,
+          "edges": 673,
+          "x_categories": 100,
+          "t_categories": 1
+        },
+        {
+          "round": 5,
+          "dS": -3831.3450522261896,
+          "nmoves": 44282,
+          "entropy": 271364.4663923123,
+          "edges": 783,
+          "x_categories": 87,
+          "t_categories": 1
+        },
+        {
+          "round": 6,
+          "dS": -2516.2215409170844,
+          "nmoves": 58349,
+          "entropy": 268848.2200974886,
+          "edges": 848,
+          "x_categories": 64,
+          "t_categories": 1
+        },
+        {
+          "round": 7,
+          "dS": -2253.127173372234,
+          "nmoves": 67167,
+          "entropy": 266596.30473999266,
+          "edges": 960,
+          "x_categories": 39,
+          "t_categories": 1
+        },
+        {
+          "round": 8,
+          "dS": -1531.1220066353967,
+          "nmoves": 68222,
+          "entropy": 265066.23916327953,
+          "edges": 1033,
+          "x_categories": 24,
+          "t_categories": 1
+        },
+        {
+          "round": 9,
+          "dS": -1612.4447915484534,
+          "nmoves": 60768,
+          "entropy": 263457.7228300478,
+          "edges": 1071,
+          "x_categories": 9,
+          "t_categories": 1
+        },
+        {
+          "round": 10,
+          "dS": -1230.1031894093394,
+          "nmoves": 98870,
+          "entropy": 262230.4214687348,
+          "edges": 1108,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 11,
+          "dS": -542.5267217983356,
+          "nmoves": 161323,
+          "entropy": 261687.9949923518,
+          "edges": 1162,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 12,
+          "dS": -340.3285553871088,
+          "nmoves": 185759,
+          "entropy": 261349.98245854367,
+          "edges": 1214,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 13,
+          "dS": -314.7006983416564,
+          "nmoves": 135090,
+          "entropy": 261036.9963988791,
+          "edges": 1254,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 14,
+          "dS": -195.9862813648435,
+          "nmoves": 167422,
+          "entropy": 260841.9145737884,
+          "edges": 1281,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 15,
+          "dS": -125.26028192289095,
+          "nmoves": 156071,
+          "entropy": 260722.25535552707,
+          "edges": 1293,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 16,
+          "dS": -117.28578288337648,
+          "nmoves": 170553,
+          "entropy": 260613.38822491225,
+          "edges": 1304,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 17,
+          "dS": -79.79954215668926,
+          "nmoves": 146327,
+          "entropy": 260536.0050710296,
+          "edges": 1314,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 18,
+          "dS": -77.96039114273577,
+          "nmoves": 174804,
+          "entropy": 260461.97973063632,
+          "edges": 1321,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 19,
+          "dS": -50.6799778711193,
+          "nmoves": 164060,
+          "entropy": 260414.69992500544,
+          "edges": 1331,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 20,
+          "dS": -59.51511362208956,
+          "nmoves": 173301,
+          "entropy": 260364.44453291263,
+          "edges": 1339,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 21,
+          "dS": -51.826951597073624,
+          "nmoves": 206623,
+          "entropy": 260310.5086632031,
+          "edges": 1344,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 22,
+          "dS": -33.24352108251824,
+          "nmoves": 154766,
+          "entropy": 260274.40600509185,
+          "edges": 1350,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 23,
+          "dS": -24.876876319918637,
+          "nmoves": 171963,
+          "entropy": 260249.52912877186,
+          "edges": 1350,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 24,
+          "dS": -16.018656012120054,
+          "nmoves": 139664,
+          "entropy": 260233.2971409662,
+          "edges": 1350,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 25,
+          "dS": -155.3826989543075,
+          "nmoves": 135775,
+          "entropy": 260077.69731745013,
+          "edges": 1352,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 26,
+          "dS": -149.1577349413718,
+          "nmoves": 154002,
+          "entropy": 259935.7975040311,
+          "edges": 1364,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 27,
+          "dS": -48.480711558111494,
+          "nmoves": 161060,
+          "entropy": 259889.81305908423,
+          "edges": 1376,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 28,
+          "dS": -33.0688857066268,
+          "nmoves": 227377,
+          "entropy": 259857.18632497374,
+          "edges": 1387,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 29,
+          "dS": -13.182581375097929,
+          "nmoves": 185032,
+          "entropy": 259844.00374359838,
+          "edges": 1389,
+          "x_categories": 3,
+          "t_categories": 1
+        },
+        {
+          "round": 30,
+          "dS": -35.01135052856345,
+          "nmoves": 198697,
+          "entropy": 259823.66513948096,
+          "edges": 1394,
+          "x_categories": 3,
+          "t_categories": 1
+        }
+      ]
+    }
+  }
+}

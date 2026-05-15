@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "errors": [
+    "float() argument must be a string or a real number, not 'Vector_double'"
+  ],
+  "out_dir": "out_fig3/run_20260227_162044_seed1",
+  "time_seconds": 2197.9761729240417
+}

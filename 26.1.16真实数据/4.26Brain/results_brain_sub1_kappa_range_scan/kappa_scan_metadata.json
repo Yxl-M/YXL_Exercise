@@ -1,0 +1,27 @@
+{
+  "W_source": "/Users/yuanxianglai/PycharmProjects/Exercise/26.1.16真实数据/4.26Brain/sub-1_ses-1_Probabilistic-Tractography_36-Lausanne-Dilated_CountScaled.csv",
+  "N": 82,
+  "rho_W": 0.14267182859991828,
+  "alpha_over_beta_upper_bound": 7.009092192994944,
+  "beta_fixed": 1.0,
+  "alpha_over_beta_values": [
+    0.1,
+    2.1,
+    4.1,
+    6.1
+  ],
+  "gamma_over_beta_values": [
+    0.1,
+    2.1,
+    4.1,
+    6.1
+  ],
+  "error_threshold": 1e-06,
+  "kappa_start": 1e-08,
+  "kappa_expand_factor": 2.0,
+  "kappa_hard_max": 10.0,
+  "kappa_bisection_iters": 50,
+  "fixed_point_tol": 1e-13,
+  "fixed_point_max_iter": 10000,
+  "fixed_point_damping": 0.7
+}

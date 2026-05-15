@@ -1,0 +1,7 @@
+tag,theta_min,theta_max,theta_mean,theta_std,theta_all_zero,theta_n_unique_rounded_12,theta_source,theta_scalar_broadcast,theta_nonfinite_count,theta_repaired,theta_repair_mode,theta_clip_abs,theta_fill_value
+cv_fold_1,0.0,0.0,0.0,0.0,True,1,theta.fa_scalar,True,623,True,all_nonfinite_to_zero+clip,50.0,0.0
+cv_fold_2,0.0,0.0,0.0,0.0,True,1,theta.fa_scalar,True,623,True,all_nonfinite_to_zero+clip,50.0,0.0
+cv_fold_3,0.0,0.0,0.0,0.0,True,1,theta.fa_scalar,True,623,True,all_nonfinite_to_zero+clip,50.0,0.0
+cv_fold_4,0.0,0.0,0.0,0.0,True,1,theta.fa_scalar,True,623,True,all_nonfinite_to_zero+clip,50.0,0.0
+cv_fold_5,0.0,0.0,0.0,0.0,True,1,theta.fa_scalar,True,623,True,all_nonfinite_to_zero+clip,50.0,0.0
+full,0.0,0.0,0.0,0.0,True,1,theta.fa_scalar,True,623,True,all_nonfinite_to_zero+clip,50.0,0.0

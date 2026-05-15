@@ -1,0 +1,30 @@
+{
+  "network_csv": "/Users/yuanxianglai/PycharmProjects/Exercise/26.1.16真实数据/4.18Ants/tejon189_network_edges_for_simulation.csv",
+  "N": 212,
+  "M": 265,
+  "rho_W": 312.2658938097041,
+  "alpha_over_beta_upper_bound": 0.0032023990446084496,
+  "beta_fixed": 1.0,
+  "alpha_over_beta_values": [
+    0.0005,
+    0.001,
+    0.0015,
+    0.002,
+    0.0025
+  ],
+  "gamma_over_beta_values": [
+    0.0005,
+    0.001,
+    0.0015,
+    0.002,
+    0.0025
+  ],
+  "error_threshold": 1e-06,
+  "kappa_start": 1,
+  "kappa_expand_factor": 4.0,
+  "kappa_hard_max": 800.0,
+  "kappa_bisection_iters": 50,
+  "fixed_point_tol": 1e-10,
+  "fixed_point_max_iter": 3000,
+  "fixed_point_damping": 0.7
+}

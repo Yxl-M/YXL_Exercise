@@ -1,0 +1,8 @@
+lambda,mean_heldout_loglik_total,std_heldout_loglik_total,mean_heldout_loglik_per_entry,std_heldout_loglik_per_entry,mean_heldout_loglik_per_vote,std_heldout_loglik_per_vote,mean_edges,std_edges,any_theta_invalid
+0.3,,,,,,,11891.4,19.806564568344466,True
+1.0,,,,,,,11271.0,22.901964981197573,True
+3.0,,,,,,,10363.8,37.305495573708654,True
+8.0,,,,,,,9650.2,117.57848442636096,True
+20.0,,,,,,,9012.2,165.43790375847982,True
+50.0,,,,,,,5990.0,46.59935621872903,True
+130.0,,,,,,,4030.8,30.938648968563577,True

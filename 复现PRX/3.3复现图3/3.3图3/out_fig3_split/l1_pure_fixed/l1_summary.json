@@ -1,0 +1,88 @@
+{
+  "npz_path": "/Users/yuanxianglai/PycharmProjects/Exercise/复现PRX/3.2图3/votes_2007_2010_cleaned_N623_M619.npz",
+  "shape": [
+    623,
+    619
+  ],
+  "value_counts": {
+    "-1": 89388,
+    "0": 192696,
+    "1": 103553
+  },
+  "splits_path": "/Users/yuanxianglai/PycharmProjects/Exercise/复现PRX/3.3复现图3/3.3图3/out_fig3_split/shared_splits_5fold_seed1.npz",
+  "pure_l1_settings_note": "Inference disables sbm, but keeps latent_edges=True so graph-tool can update/add edges. SBM is fitted post-hoc only for colors.",
+  "scan": {
+    "coarse_lambdas": [
+      0.3,
+      1,
+      3,
+      8,
+      20,
+      50,
+      130
+    ],
+    "fine_multipliers": [
+      0.5,
+      0.7,
+      0.85,
+      1.0,
+      1.2,
+      1.5,
+      2.0
+    ],
+    "fine_bounds": [
+      0.05,
+      250.0
+    ],
+    "best_coarse_lambda": 1.0,
+    "best_lambda": 1.5,
+    "selection_method": "by_edge_fallback",
+    "primary_score": "ll_per_entry"
+  },
+  "cv_any_theta_invalid": true,
+  "full": {
+    "best_lambda": 1.5,
+    "edges": 16802,
+    "n_negative_edges": 7094,
+    "n_positive_edges": 9708,
+    "n_zero_edges": 0,
+    "theta": {
+      "tag": "full",
+      "theta_min": 0.0,
+      "theta_max": 0.0,
+      "theta_mean": 0.0,
+      "theta_std": 0.0,
+      "theta_all_zero": true,
+      "theta_n_unique_rounded_12": 1,
+      "theta_source": "theta.fa_scalar",
+      "theta_scalar_broadcast": true,
+      "theta_nonfinite_scalar_seen": true,
+      "theta_nonfinite_repaired": true,
+      "theta_valid_for_scoring": false
+    },
+    "entropy_args_used_full": {
+      "sbm": false,
+      "latent_edges": true,
+      "xdist": false,
+      "tdist": [
+        false
+      ],
+      "xdist_uniform": false,
+      "tdist_uniform": [
+        false
+      ],
+      "xl1": 1.5,
+      "tl1": [
+        0.0
+      ]
+    },
+    "last_round": 30,
+    "last_dS_total": -816.5133416115608,
+    "last_nmoves_edges": 134656,
+    "n_blocks_posthoc_sbm": 6
+  },
+  "paper_target_hint": {
+    "l1_edges_approx": 10911,
+    "note": "If CV scores are invalid due to theta issues, selection falls back to edge-count closeness to the paper target."
+  }
+}

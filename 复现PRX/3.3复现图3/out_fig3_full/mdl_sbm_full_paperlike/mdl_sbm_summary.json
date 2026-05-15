@@ -1,0 +1,34 @@
+{
+  "shape": [
+    623,
+    619
+  ],
+  "full_edges": 1468,
+  "n_blocks": 4,
+  "theta_std": 0.0,
+  "theta_min": 0.0,
+  "theta_max": 0.0,
+  "theta_all_zero": true,
+  "positive_edges": 0,
+  "negative_edges": 1468,
+  "weight_categories": [
+    -0.43,
+    -0.33,
+    0.29,
+    0.36,
+    0.44,
+    0.76,
+    1.01,
+    1.6300000000000001
+  ],
+  "weight_counts": [
+    15,
+    17,
+    544,
+    14,
+    846,
+    22,
+    8,
+    2
+  ]
+}

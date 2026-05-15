@@ -1,0 +1,87 @@
+[run] out_dir = out_fig3/run_20260226_160130_seed1
+[run] config hash = 578d23d99ce3
+[data] X shape=(623, 619), unique=[-1  0  1]
+
+=== Fit: MDL + SBM (full data) ===
+[MDL+SBM] round=000  dS=-15206.7  nmoves=466229  E=178  B=624
+[MDL+SBM] round=001  dS=-12282.5  nmoves=434863  E=428  B=624
+[MDL+SBM] round=002  dS=-6742.64  nmoves=520679  E=668  B=624
+[MDL+SBM] round=003  dS=-3539.39  nmoves=767994  E=874  B=624
+[MDL+SBM] round=004  dS=-2488.43  nmoves=933446  E=1051  B=624
+[MDL+SBM] round=005  dS=-1483.07  nmoves=1065192  E=1204  B=624
+[MDL+SBM] round=006  dS=-879.143  nmoves=1453059  E=1332  B=624
+[MDL+SBM] round=007  dS=-533.441  nmoves=1239690  E=1434  B=624
+[MDL+SBM] round=008  dS=-567.172  nmoves=1188768  E=1518  B=624
+[MDL+SBM] round=009  dS=-316.646  nmoves=1380668  E=1607  B=624
+[MDL+SBM] round=010  dS=-195.324  nmoves=1287498  E=1656  B=624
+[MDL+SBM] round=011  dS=-77.2525  nmoves=1151731  E=1696  B=624
+[MDL+SBM] round=012  dS=-52.1427  nmoves=1282365  E=1732  B=624
+[MDL+SBM] round=013  dS=-85.5384  nmoves=1290910  E=1766  B=624
+[MDL+SBM] round=014  dS=-31.4449  nmoves=1484129  E=1788  B=624
+[MDL+SBM] round=015  dS=-6.19306  nmoves=1424060  E=1793  B=624
+[MDL+SBM] round=016  dS=-16.2564  nmoves=1460847  E=1796  B=624
+[MDL+SBM] round=017  dS=-0.416455  nmoves=1299729  E=1794  B=624
+[MDL+SBM] round=018  dS=-1.55025  nmoves=1396740  E=1795  B=624
+[MDL+SBM] round=019  dS=-2.52293  nmoves=1380698  E=1797  B=624
+[MDL+SBM] round=020  dS=-12.7734  nmoves=1444453  E=1802  B=624
+[MDL+SBM] round=021  dS=-46.6882  nmoves=1373594  E=1830  B=624
+[MDL+SBM] round=022  dS=-12.5594  nmoves=1419582  E=1842  B=624
+[MDL+SBM] round=023  dS=-5.98359  nmoves=1350019  E=1849  B=624
+[MDL+SBM] round=024  dS=-4.43094  nmoves=1453025  E=1852  B=624
+[MDL+SBM] round=025  dS=-4.14543  nmoves=1312772  E=1852  B=624
+[MDL+SBM] round=026  dS=-7.60281e-11  nmoves=1402659  E=1852  B=624
+[MDL+SBM] round=027  dS=-0.142462  nmoves=1397560  E=1852  B=624
+[MDL+SBM] round=028  dS=-26.3658  nmoves=1426714  E=1864  B=624
+[MDL+SBM] round=029  dS=-12.8567  nmoves=1409438  E=1867  B=624
+[MDL+SBM] round=030  dS=-6.94557  nmoves=1459479  E=1872  B=624
+[MDL+SBM] round=031  dS=-6.85946  nmoves=1312925  E=1875  B=624
+[MDL+SBM] round=032  dS=-1.62008  nmoves=1454567  E=1881  B=624
+[MDL+SBM] round=033  dS=-1.95347  nmoves=1352230  E=1885  B=624
+[MDL+SBM] round=034  dS=-0.000215349  nmoves=1606620  E=1885  B=624
+[MDL+SBM] round=035  dS=-2.57803  nmoves=1384447  E=1885  B=624
+[MDL+SBM] round=036  dS=-9.23986  nmoves=1535073  E=1891  B=624
+[MDL+SBM] round=037  dS=-0.529614  nmoves=1373896  E=1893  B=624
+[MDL+SBM] round=038  dS=-0.542711  nmoves=1423491  E=1894  B=624
+[MDL+SBM] round=039  dS=-1.51704  nmoves=1504097  E=1893  B=624
+[MDL+SBM] round=040  dS=-0.703664  nmoves=1465687  E=1893  B=624
+[MDL+SBM] round=041  dS=-5.53655e-11  nmoves=1493937  E=1893  B=624
+[MDL+SBM] round=042  dS=-2.42974  nmoves=1379277  E=1893  B=624
+[MDL+SBM] round=043  dS=-6.92069e-11  nmoves=1471468  E=1893  B=624
+[MDL+SBM] round=044  dS=-0.596053  nmoves=1396092  E=1893  B=624
+[MDL+SBM] round=045  dS=-0.116305  nmoves=1431639  E=1893  B=624
+[MDL+SBM] round=046  dS=-0.330934  nmoves=1373890  E=1895  B=624
+[MDL+SBM] round=047  dS=-11.5295  nmoves=1359361  E=1897  B=624
+[MDL+SBM] round=048  dS=-1.2512  nmoves=1434837  E=1900  B=624
+[MDL+SBM] round=049  dS=-0.000225935  nmoves=1451190  E=1900  B=624
+[MDL+SBM] round=050  dS=-0.0143995  nmoves=1595596  E=1900  B=624
+[MDL+SBM] round=051  dS=-0.00203821  nmoves=1407406  E=1900  B=624
+[MDL+SBM] round=052  dS=-5.49327e-06  nmoves=1452406  E=1900  B=624
+[MDL+SBM] round=053  dS=-0.00157506  nmoves=1469067  E=1900  B=624
+[MDL+SBM] round=054  dS=-6.28716e-06  nmoves=1502924  E=1900  B=624
+[MDL+SBM] round=055  dS=-0.505054  nmoves=1502201  E=1900  B=624
+[MDL+SBM] round=056  dS=-0.00289342  nmoves=1410335  E=1900  B=624
+[MDL+SBM] round=057  dS=-0.364648  nmoves=1399422  E=1900  B=624
+[MDL+SBM] round=058  dS=-1.23295  nmoves=1451673  E=1899  B=624
+[MDL+SBM] round=059  dS=-0.255663  nmoves=1356141  E=1899  B=624
+[MDL+SBM] round=060  dS=-1.17581e-10  nmoves=1479783  E=1899  B=624
+[MDL+SBM] round=061  dS=-1.31024e-11  nmoves=1453917  E=1899  B=624
+[MDL+SBM] round=062  dS=-0.231348  nmoves=1356001  E=1899  B=624
+[MDL+SBM] round=063  dS=-0.0203948  nmoves=1341081  E=1899  B=624
+[MDL+SBM] round=064  dS=-1.2777  nmoves=1375494  E=1899  B=624
+[MDL+SBM] round=065  dS=-0.00183617  nmoves=1440781  E=1899  B=624
+[MDL+SBM] round=066  dS=-0.112084  nmoves=1552246  E=1899  B=624
+[MDL+SBM] round=067  dS=-1.18521  nmoves=1483820  E=1898  B=624
+[MDL+SBM] round=068  dS=-0.0059781  nmoves=1549253  E=1898  B=624
+[MDL+SBM] round=069  dS=-0.824729  nmoves=1436371  E=1898  B=624
+[MDL+SBM] round=070  dS=-0.173643  nmoves=1371119  E=1898  B=624
+[MDL+SBM] round=071  dS=-0.472627  nmoves=1606226  E=1898  B=624
+[MDL+SBM] round=072  dS=-6.88658e-11  nmoves=1492690  E=1898  B=624
+[MDL+SBM] round=073  dS=-3.95348  nmoves=1412750  E=1898  B=624
+[MDL+SBM] round=074  dS=-1.60039  nmoves=1413549  E=1895  B=624
+[MDL+SBM] round=075  dS=-1.43664  nmoves=1424614  E=1898  B=624
+[MDL+SBM] round=076  dS=-7.09122e-11  nmoves=1489897  E=1898  B=624
+[MDL+SBM] round=077  dS=-0.805758  nmoves=1530734  E=1898  B=624
+[MDL+SBM] round=078  dS=-0.736172  nmoves=1315796  E=1898  B=624
+[MDL+SBM] round=079  dS=-1.177  nmoves=1499133  E=1898  B=624
+
+[ERROR] exception occurred:

@@ -1,0 +1,138 @@
+{
+  "edge_csv": "/Users/yuanxianglai/PycharmProjects/Exercise/26.1.16真实数据/4.25Epidemic/Austin_extracted/Austin/city_network_edges.csv",
+  "node_shapefile": "/Users/yuanxianglai/PycharmProjects/Exercise/26.1.16真实数据/4.25Epidemic/Austin_extracted/Austin/city_network_nodes.shp",
+  "N": 218,
+  "directed_edges": 34560,
+  "rho_W": 1864.4851191080645,
+  "alpha_over_beta": 0.0003,
+  "gamma_over_beta": 0.0003,
+  "beta": 1.0,
+  "alpha": 0.0003,
+  "gamma": 0.0003,
+  "kappa_target": 30000.0,
+  "kappa_continuation": [
+    0.0,
+    100.0,
+    300.0,
+    1000.0,
+    3000.0,
+    10000.0,
+    20000.0,
+    30000.0
+  ],
+  "fixed_point_tol": 1e-11,
+  "fixed_point_max_iter": 8000,
+  "fixed_point_damping": 0.5,
+  "phi_min": 5.357218420421796e-07,
+  "phi_mean": 2.417440168045954e-05,
+  "phi_max": 0.00015507781224138645,
+  "top12_nodes_by_phi": [
+    {
+      "node_id": "48453001100",
+      "phi_infty_nonlinear": 0.00015507781224138645,
+      "p_infty_nonlinear": 0.4601333192035774,
+      "x": -97.74243553311945,
+      "y": 30.26629450783546
+    },
+    {
+      "node_id": "48453001858",
+      "phi_infty_nonlinear": 8.997875015337049e-05,
+      "p_infty_nonlinear": 0.0061955099580984115,
+      "x": -97.57751708842682,
+      "y": 30.45959653349184
+    },
+    {
+      "node_id": "48453001855",
+      "phi_infty_nonlinear": 6.994795846159847e-05,
+      "p_infty_nonlinear": 0.003245571315228007,
+      "x": -97.60969106199198,
+      "y": 30.47496445752244
+    },
+    {
+      "node_id": "48453001841",
+      "phi_infty_nonlinear": 5.807594430778949e-05,
+      "p_infty_nonlinear": 0.0035914721634669146,
+      "x": -97.63113509514132,
+      "y": 30.427711747664603
+    },
+    {
+      "node_id": "48453002421",
+      "phi_infty_nonlinear": 5.571712603435157e-05,
+      "p_infty_nonlinear": 0.0013115257790348614,
+      "x": -97.80651650065609,
+      "y": 30.162876017853996
+    },
+    {
+      "node_id": "48453001200",
+      "phi_infty_nonlinear": 5.540950064486913e-05,
+      "p_infty_nonlinear": 0.07169530043587549,
+      "x": -97.76012181935181,
+      "y": 30.27372478952023
+    },
+    {
+      "node_id": "48453001760",
+      "phi_infty_nonlinear": 5.319464141365024e-05,
+      "p_infty_nonlinear": 0.010153996499144226,
+      "x": -97.89009276600765,
+      "y": 30.364823904664007
+    },
+    {
+      "node_id": "48453001770",
+      "phi_infty_nonlinear": 5.2189870917516284e-05,
+      "p_infty_nonlinear": 0.00017296104746078922,
+      "x": -97.89253796231002,
+      "y": 30.191169940100774
+    },
+    {
+      "node_id": "48453002402",
+      "phi_infty_nonlinear": 4.978820078627245e-05,
+      "p_infty_nonlinear": 0.0008267989011437101,
+      "x": -97.7751659348259,
+      "y": 30.20170076820302
+    },
+    {
+      "node_id": "48453001737",
+      "phi_infty_nonlinear": 4.921477244790034e-05,
+      "p_infty_nonlinear": 0.002671220848559222,
+      "x": -97.88097593181485,
+      "y": 30.21415081137333
+    },
+    {
+      "node_id": "48453001849",
+      "phi_infty_nonlinear": 4.8396415145116155e-05,
+      "p_infty_nonlinear": 0.04270419772407152,
+      "x": -97.72012620385186,
+      "y": 30.394641735570517
+    },
+    {
+      "node_id": "48453000902",
+      "phi_infty_nonlinear": 4.8039826551608894e-05,
+      "p_infty_nonlinear": 0.017595675532323676,
+      "x": -97.71597024608322,
+      "y": 30.259192020351012
+    }
+  ],
+  "network_stats": {
+    "edge_csv_path": "/Users/yuanxianglai/PycharmProjects/Exercise/26.1.16真实数据/4.25Epidemic/Austin_extracted/Austin/city_network_edges.csv",
+    "N": 218,
+    "raw_rows": 34777,
+    "raw_positive_rows": 34777,
+    "self_loop_rows_dropped": 217,
+    "directed_edges_after_drop": 34560,
+    "out_strength_min": 58.0,
+    "out_strength_mean": 1807.8440366972477,
+    "out_strength_max": 7323.0,
+    "in_strength_min": 0.0,
+    "in_strength_mean": 1807.8440366972477,
+    "in_strength_max": 42343.0
+  },
+  "shapefile_stats": {
+    "shapefile_path": "/Users/yuanxianglai/PycharmProjects/Exercise/26.1.16真实数据/4.25Epidemic/Austin_extracted/Austin/city_network_nodes.shp",
+    "num_shapes": 218,
+    "fields": [
+      "id",
+      "county",
+      "zip"
+    ]
+  }
+}

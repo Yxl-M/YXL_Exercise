@@ -1,0 +1,214 @@
+[run] out_dir = out_fig3/run_20260227_111809_seed1
+[run] config hash = d479dc4c3a56
+[data] X shape=(623, 619), unique=[-1  0  1]
+
+=== Fit: MDL + SBM (full data) ===
+[MDL+SBM] round=000  dS=-13753.9  nmoves=308629  E=167  B_total=624  B_occ=1
+[MDL+SBM] round=001  dS=-11464.3  nmoves=209822  E=416  B_total=624  B_occ=1
+[MDL+SBM] round=002  dS=-6525.04  nmoves=234231  E=644  B_total=624  B_occ=1
+[MDL+SBM] round=003  dS=-3716.63  nmoves=248409  E=805  B_total=624  B_occ=1
+[MDL+SBM] round=004  dS=-3822.94  nmoves=359684  E=1003  B_total=624  B_occ=1
+[MDL+SBM] round=005  dS=-1658.85  nmoves=518650  E=1173  B_total=624  B_occ=1
+[MDL+SBM] round=006  dS=-1112.75  nmoves=490443  E=1303  B_total=624  B_occ=1
+[MDL+SBM] round=007  dS=-684.399  nmoves=547746  E=1418  B_total=624  B_occ=1
+[MDL+SBM] round=008  dS=-419.39  nmoves=501080  E=1502  B_total=624  B_occ=1
+[MDL+SBM] round=009  dS=-292.249  nmoves=562905  E=1580  B_total=624  B_occ=1
+[MDL+SBM] round=010  dS=-145.481  nmoves=568368  E=1629  B_total=624  B_occ=1
+[MDL+SBM] round=011  dS=-77.3126  nmoves=670137  E=1672  B_total=624  B_occ=1
+[MDL+SBM] round=012  dS=-83.6089  nmoves=732399  E=1710  B_total=624  B_occ=1
+[MDL+SBM] round=013  dS=-38.2622  nmoves=667992  E=1724  B_total=624  B_occ=1
+[MDL+SBM] round=014  dS=-21.0411  nmoves=731974  E=1741  B_total=624  B_occ=1
+[MDL+SBM] round=015  dS=-119.088  nmoves=634186  E=1743  B_total=624  B_occ=3
+[MDL+SBM] round=016  dS=-84.2792  nmoves=676760  E=1765  B_total=624  B_occ=3
+[MDL+SBM] round=017  dS=-63.2659  nmoves=594431  E=1788  B_total=624  B_occ=3
+[MDL+SBM] round=018  dS=-31.8409  nmoves=610761  E=1809  B_total=624  B_occ=3
+[MDL+SBM] round=019  dS=-47.0383  nmoves=671468  E=1826  B_total=624  B_occ=3
+[MDL+SBM] round=020  dS=-64.1214  nmoves=833554  E=1840  B_total=624  B_occ=3
+[MDL+SBM] round=021  dS=-17.6944  nmoves=651029  E=1843  B_total=624  B_occ=3
+[MDL+SBM] round=022  dS=-3.99476  nmoves=898212  E=1846  B_total=624  B_occ=3
+[MDL+SBM] round=023  dS=-8.29796  nmoves=895471  E=1851  B_total=624  B_occ=3
+[MDL+SBM] round=024  dS=-2.16218  nmoves=892873  E=1852  B_total=624  B_occ=3
+[MDL+SBM] round=025  dS=-0.478493  nmoves=768141  E=1852  B_total=624  B_occ=3
+[MDL+SBM] round=026  dS=-2.4737  nmoves=800199  E=1852  B_total=624  B_occ=3
+[MDL+SBM] round=027  dS=-9.61838  nmoves=715861  E=1852  B_total=624  B_occ=3
+[MDL+SBM] round=028  dS=-3.12061  nmoves=684094  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=029  dS=-1.28601  nmoves=792994  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=030  dS=-3.431  nmoves=859950  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=031  dS=-3.76502  nmoves=847614  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=032  dS=-0.256334  nmoves=826483  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=033  dS=0  nmoves=722482  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=034  dS=-2.06098  nmoves=912391  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=035  dS=0  nmoves=873953  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=036  dS=-0.0253755  nmoves=946473  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=037  dS=-12.351  nmoves=926814  E=1854  B_total=624  B_occ=3
+[MDL+SBM] round=038  dS=-10.1359  nmoves=819999  E=1855  B_total=624  B_occ=3
+[MDL+SBM] round=039  dS=-3.41327  nmoves=740164  E=1854  B_total=624  B_occ=3
+[MDL+SBM] FINAL N=623 E=1854
+
+=== 3-fold CV: MDL +SBM ===
+[CV][MDL +SBM] fold=0 trainM=412 testM=207
+[MDL+SBM] round=000  dS=-9027.2  nmoves=233270
+[MDL+SBM] round=001  dS=-8483.72  nmoves=256753
+[MDL+SBM] round=002  dS=-4501.54  nmoves=229323
+[MDL+SBM] round=003  dS=-3377.88  nmoves=223449
+[MDL+SBM] round=004  dS=-2501.58  nmoves=442786
+[MDL+SBM] round=005  dS=-824.97  nmoves=547349
+[MDL+SBM] round=006  dS=-495.105  nmoves=476879
+[MDL+SBM] round=007  dS=-348.642  nmoves=492101
+[MDL+SBM] round=008  dS=-173.175  nmoves=548914
+[MDL+SBM] round=009  dS=-96.2472  nmoves=595265
+[MDL+SBM] round=010  dS=-23.3163  nmoves=722115
+[MDL+SBM] round=011  dS=-5.7337  nmoves=823546
+[MDL+SBM] round=012  dS=-82.2299  nmoves=875128
+[MDL+SBM] round=013  dS=-24.4583  nmoves=758701
+[MDL+SBM] round=014  dS=-12.6417  nmoves=749147
+[MDL+SBM] round=015  dS=-11.8945  nmoves=589168
+[MDL+SBM] round=016  dS=-21.8308  nmoves=742108
+[MDL+SBM] round=017  dS=-9.92748  nmoves=680895
+[MDL+SBM] round=018  dS=-6.06719  nmoves=808300
+[MDL+SBM] round=019  dS=-5.65224  nmoves=746010
+[MDL+SBM] round=020  dS=-7.72054  nmoves=623688
+[MDL+SBM] round=021  dS=-9.78207  nmoves=755114
+[MDL+SBM] round=022  dS=-1.5675  nmoves=702731
+[MDL+SBM] round=023  dS=-12.6832  nmoves=709489
+[MDL+SBM] round=024  dS=-3.02279  nmoves=758632
+[CV][MDL +SBM] fold=0 heldout_loglik=-141690
+[CV][MDL +SBM] fold=1 trainM=413 testM=206
+[MDL+SBM] round=000  dS=-7933.21  nmoves=223574
+[MDL+SBM] round=001  dS=-7711.59  nmoves=251413
+[MDL+SBM] round=002  dS=-4648.57  nmoves=239848
+[MDL+SBM] round=003  dS=-3105.18  nmoves=235942
+[MDL+SBM] round=004  dS=-2370.69  nmoves=517295
+[MDL+SBM] round=005  dS=-843.48  nmoves=458893
+[MDL+SBM] round=006  dS=-469.336  nmoves=528255
+[MDL+SBM] round=007  dS=-287.174  nmoves=392780
+[MDL+SBM] round=008  dS=-133.907  nmoves=430973
+[MDL+SBM] round=009  dS=-95.4262  nmoves=665776
+[MDL+SBM] round=010  dS=-38.683  nmoves=746833
+[MDL+SBM] round=011  dS=-17.8786  nmoves=724668
+[MDL+SBM] round=012  dS=-6.94506  nmoves=749235
+[MDL+SBM] round=013  dS=-4.72605  nmoves=648728
+[MDL+SBM] round=014  dS=-13.4569  nmoves=651149
+[MDL+SBM] round=015  dS=-6.69843  nmoves=760166
+[MDL+SBM] round=016  dS=-8.96405  nmoves=700287
+[MDL+SBM] round=017  dS=-2.77233  nmoves=653238
+[MDL+SBM] round=018  dS=-2.16897  nmoves=653082
+[MDL+SBM] round=019  dS=-4.41974  nmoves=653914
+[MDL+SBM] round=020  dS=-2.85391  nmoves=654220
+[MDL+SBM] round=021  dS=-3.41674  nmoves=613794
+[MDL+SBM] round=022  dS=-1.92484  nmoves=706135
+[MDL+SBM] round=023  dS=-3.65086  nmoves=665484
+[MDL+SBM] round=024  dS=-6.79697  nmoves=619198
+[CV][MDL +SBM] fold=1 heldout_loglik=-141006
+[CV][MDL +SBM] fold=2 trainM=413 testM=206
+[MDL+SBM] round=000  dS=-8770.74  nmoves=235024
+[MDL+SBM] round=001  dS=-7676.2  nmoves=285893
+[MDL+SBM] round=002  dS=-4210.74  nmoves=255302
+[MDL+SBM] round=003  dS=-2810.52  nmoves=238160
+[MDL+SBM] round=004  dS=-1953.84  nmoves=456204
+[MDL+SBM] round=005  dS=-998.232  nmoves=515526
+[MDL+SBM] round=006  dS=-522.369  nmoves=468048
+[MDL+SBM] round=007  dS=-330.985  nmoves=503125
+[MDL+SBM] round=008  dS=-242.923  nmoves=534073
+[MDL+SBM] round=009  dS=-131.458  nmoves=604205
+[MDL+SBM] round=010  dS=-63.7182  nmoves=540958
+[MDL+SBM] round=011  dS=-24.6516  nmoves=626012
+[MDL+SBM] round=012  dS=-8.73006  nmoves=587794
+[MDL+SBM] round=013  dS=-0.00051349  nmoves=569675
+[MDL+SBM] round=014  dS=-0.759566  nmoves=581133
+[MDL+SBM] round=015  dS=-2.66704  nmoves=605614
+[MDL+SBM] round=016  dS=-1.00218  nmoves=584278
+[MDL+SBM] round=017  dS=-7.70397  nmoves=561235
+[MDL+SBM] round=018  dS=-11.7622  nmoves=468399
+[MDL+SBM] round=019  dS=-0.295804  nmoves=603870
+[MDL+SBM] round=020  dS=-1.46873  nmoves=606778
+[MDL+SBM] round=021  dS=-1.9253  nmoves=583333
+[MDL+SBM] round=022  dS=-1.02955  nmoves=618694
+[MDL+SBM] round=023  dS=-0.0983755  nmoves=606706
+[MDL+SBM] round=024  dS=-0.29776  nmoves=552506
+[CV][MDL +SBM] fold=2 heldout_loglik=-141006
+
+=== 3-fold CV: MDL (no SBM) ===
+[CV][MDL] fold=0 trainM=412 testM=207
+[MDL] round=000  dS=-10090.9  nmoves=226009
+[MDL] round=001  dS=-10576.5  nmoves=239889
+[MDL] round=002  dS=-5708.9  nmoves=226803
+[MDL] round=003  dS=-4634.28  nmoves=215566
+[MDL] round=004  dS=-3726.87  nmoves=273422
+[MDL] round=005  dS=-2026.1  nmoves=602887
+[MDL] round=006  dS=-1475.42  nmoves=694123
+[MDL] round=007  dS=-1287.69  nmoves=733283
+[MDL] round=008  dS=-977.673  nmoves=622474
+[MDL] round=009  dS=-711.106  nmoves=797481
+[MDL] round=010  dS=-900.043  nmoves=833473
+[MDL] round=011  dS=-582.823  nmoves=909271
+[MDL] round=012  dS=-519.403  nmoves=892708
+[MDL] round=013  dS=-457.098  nmoves=1133620
+[MDL] round=014  dS=-465.053  nmoves=1171589
+[MDL] round=015  dS=-401.046  nmoves=1221309
+[MDL] round=016  dS=-376.368  nmoves=1345369
+[MDL] round=017  dS=-366.956  nmoves=1197690
+[MDL] round=018  dS=-376.078  nmoves=1448280
+[MDL] round=019  dS=-330.303  nmoves=1446075
+[MDL] round=020  dS=-320.005  nmoves=1475496
+[MDL] round=021  dS=-332.446  nmoves=1241996
+[MDL] round=022  dS=-325.24  nmoves=1362631
+[MDL] round=023  dS=-342.57  nmoves=1691272
+[MDL] round=024  dS=-329.635  nmoves=1751976
+[CV][MDL] fold=0 heldout_loglik=-141690
+[CV][MDL] fold=1 trainM=413 testM=206
+[MDL] round=000  dS=-8989.97  nmoves=197045
+[MDL] round=001  dS=-9511.31  nmoves=246270
+[MDL] round=002  dS=-5624.27  nmoves=251612
+[MDL] round=003  dS=-4026.5  nmoves=232172
+[MDL] round=004  dS=-3338.72  nmoves=310245
+[MDL] round=005  dS=-2887.75  nmoves=480111
+[MDL] round=006  dS=-1589.55  nmoves=744419
+[MDL] round=007  dS=-1186.11  nmoves=677409
+[MDL] round=008  dS=-971.859  nmoves=707342
+[MDL] round=009  dS=-740.361  nmoves=841746
+[MDL] round=010  dS=-666.047  nmoves=672033
+[MDL] round=011  dS=-725.694  nmoves=852060
+[MDL] round=012  dS=-557.514  nmoves=1265441
+[MDL] round=013  dS=-448.935  nmoves=1333827
+[MDL] round=014  dS=-394.398  nmoves=1210028
+[MDL] round=015  dS=-415.849  nmoves=1444855
+[MDL] round=016  dS=-403.67  nmoves=1242341
+[MDL] round=017  dS=-411.705  nmoves=1474114
+[MDL] round=018  dS=-356.335  nmoves=1567698
+[MDL] round=019  dS=-362.725  nmoves=1667065
+[MDL] round=020  dS=-320.59  nmoves=1449764
+[MDL] round=021  dS=-341.187  nmoves=1447158
+[MDL] round=022  dS=-321.163  nmoves=1723023
+[MDL] round=023  dS=-317.795  nmoves=1958578
+[MDL] round=024  dS=-303.978  nmoves=1646128
+[CV][MDL] fold=1 heldout_loglik=-141006
+[CV][MDL] fold=2 trainM=413 testM=206
+[MDL] round=000  dS=-10180.9  nmoves=211048
+[MDL] round=001  dS=-9689.12  nmoves=242040
+[MDL] round=002  dS=-5477.76  nmoves=191175
+[MDL] round=003  dS=-4312.75  nmoves=243581
+[MDL] round=004  dS=-3499.63  nmoves=470494
+[MDL] round=005  dS=-1886.53  nmoves=547932
+[MDL] round=006  dS=-1171.22  nmoves=781676
+[MDL] round=007  dS=-1129.8  nmoves=740501
+[MDL] round=008  dS=-1125.56  nmoves=645008
+[MDL] round=009  dS=-839.304  nmoves=918083
+[MDL] round=010  dS=-702.909  nmoves=806355
+[MDL] round=011  dS=-584.666  nmoves=1049097
+[MDL] round=012  dS=-501.967  nmoves=962631
+[MDL] round=013  dS=-490.459  nmoves=960578
+[MDL] round=014  dS=-459.238  nmoves=1190974
+[MDL] round=015  dS=-388.638  nmoves=1371490
+[MDL] round=016  dS=-431.253  nmoves=1477412
+[MDL] round=017  dS=-412.729  nmoves=1632882
+[MDL] round=018  dS=-374.666  nmoves=1463710
+[MDL] round=019  dS=-395.586  nmoves=1639976
+[MDL] round=020  dS=-404.377  nmoves=1746707
+[MDL] round=021  dS=-394.044  nmoves=1594250
+[MDL] round=022  dS=-413.181  nmoves=1361082
+[MDL] round=023  dS=-368.673  nmoves=1503553
+[MDL] round=024  dS=-356.976  nmoves=1691817
+[CV][MDL] fold=2 heldout_loglik=-141006
+
+[ERROR] exception occurred:

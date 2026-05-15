@@ -1,0 +1,20 @@
+MDL+SBM fivefold held-out summary
+data=/Users/yuanxianglai/PycharmProjects/Exercise/复现PRX/3.2图3/votes_2007_2010_cleaned_N623_M619.npz
+shape=(623, 619)
+folds=5, seed=1, cv_restarts=2
+
+fold	heldout_total_ll	heldout_per_entry	E	B	Kx	neg_weights
+1	-65140.780301607418	-0.843224515891	1428	4	3	0
+2	-64595.617420287352	-0.836167573918	1419	4	3	0
+3	-65734.606466114928	-0.850911386969	1454	5	3	0
+4	-64161.112859881992	-0.830543065032	1429	5	3	0
+5	-66205.995478103490	-0.863980940350	1437	6	3	0
+
+mean total held-out log-pseudolikelihood = -65167.622505199048
+std  total held-out log-pseudolikelihood = 827.747127746304
+mean per-entry held-out log-pseudolikelihood = -0.844965496432
+std  per-entry held-out log-pseudolikelihood = 0.013089897851
+mean E = 1433.400000
+mean B = 4.800000
+mean Kx = 3.000000
+mean negative weights = 0.000000

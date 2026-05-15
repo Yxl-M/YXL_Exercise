@@ -1,0 +1,37 @@
+[run] out_dir = out_fig3/run_20260227_162044_seed1
+[run] config hash = 941fd248f6da
+[data] X shape=(623, 619), unique=[-1  0  1]
+
+=== Fit: MDL + SBM (full data) ===
+[MDL+SBM] round=000  dS=-11779.3  nmoves=164552  E=159  B_total=624  B_occ=1
+[MDL+SBM] round=001  dS=-10229.5  nmoves=133977  E=400  B_total=624  B_occ=1
+[MDL+SBM] round=002  dS=-6379.69  nmoves=141684  E=613  B_total=624  B_occ=1
+[MDL+SBM] round=003  dS=-3885.19  nmoves=133070  E=787  B_total=624  B_occ=1
+[MDL+SBM] round=004  dS=-2524.67  nmoves=165925  E=959  B_total=624  B_occ=1
+[MDL+SBM] round=005  dS=-1818.34  nmoves=127186  E=1098  B_total=624  B_occ=1
+[MDL+SBM] round=006  dS=-1577.38  nmoves=139545  E=1221  B_total=624  B_occ=1
+[MDL+SBM] round=007  dS=-1788.52  nmoves=136957  E=1304  B_total=624  B_occ=1
+[MDL+SBM] round=008  dS=-1775.6  nmoves=176642  E=1388  B_total=624  B_occ=1
+[MDL+SBM] round=009  dS=-1081.2  nmoves=362423  E=1496  B_total=624  B_occ=1
+[MDL+SBM] round=010  dS=-434.141  nmoves=466507  E=1567  B_total=624  B_occ=1
+[MDL+SBM] round=011  dS=-266.131  nmoves=345169  E=1652  B_total=624  B_occ=1
+[MDL+SBM] round=012  dS=-272.852  nmoves=432640  E=1717  B_total=624  B_occ=2
+[MDL+SBM] round=013  dS=-135.61  nmoves=428212  E=1779  B_total=624  B_occ=2
+[MDL+SBM] round=014  dS=-101.496  nmoves=384888  E=1814  B_total=624  B_occ=2
+[MDL+SBM] round=015  dS=-72.9184  nmoves=478399  E=1835  B_total=624  B_occ=2
+[MDL+SBM] round=016  dS=-67.352  nmoves=424673  E=1857  B_total=624  B_occ=2
+[MDL+SBM] round=017  dS=-36.6749  nmoves=447590  E=1871  B_total=624  B_occ=2
+[MDL+SBM] round=018  dS=-25.3011  nmoves=454999  E=1883  B_total=624  B_occ=2
+[MDL+SBM] round=019  dS=-18.5813  nmoves=460438  E=1895  B_total=624  B_occ=2
+[MDL+SBM] round=020  dS=-15.724  nmoves=364182  E=1904  B_total=624  B_occ=2
+[MDL+SBM] round=021  dS=-13.305  nmoves=389699  E=1911  B_total=624  B_occ=2
+[MDL+SBM] round=022  dS=-10.8597  nmoves=485581  E=1915  B_total=624  B_occ=2
+[MDL+SBM] round=023  dS=-4.03758  nmoves=416209  E=1921  B_total=624  B_occ=2
+[MDL+SBM] round=024  dS=-10.3948  nmoves=395894  E=1922  B_total=624  B_occ=2
+[MDL+SBM] round=025  dS=-0.00440971  nmoves=489138  E=1922  B_total=624  B_occ=2
+[MDL+SBM] round=026  dS=0  nmoves=430066  E=1922  B_total=624  B_occ=2
+[MDL+SBM] round=027  dS=-0.0957457  nmoves=498087  E=1922  B_total=624  B_occ=2
+[MDL+SBM] round=028  dS=-0.0976421  nmoves=516156  E=1922  B_total=624  B_occ=2
+[MDL+SBM] round=029  dS=0  nmoves=445293  E=1922  B_total=624  B_occ=2
+
+[ERROR] exception occurred (script will still write summary.json):

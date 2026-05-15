@@ -1,0 +1,10 @@
+{
+  "npz_path": "/Users/yuanxianglai/PycharmProjects/Exercise/复现PRX/3.2图3/votes_2007_2010_cleaned_N623_M619.npz",
+  "shape": [
+    623,
+    619
+  ],
+  "seed": 1,
+  "n_folds": 5,
+  "saved_split_file": "/Users/yuanxianglai/PycharmProjects/Exercise/复现PRX/3.3复现图3/3.3图3/shared_splits_5fold_seed1.npz"
+}

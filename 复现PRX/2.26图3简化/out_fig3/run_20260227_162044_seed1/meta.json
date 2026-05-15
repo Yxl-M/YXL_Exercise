@@ -1,0 +1,32 @@
+{
+  "time_start": "2026-02-27 16:20:44.864300",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "python": "3.10.19 | packaged by conda-forge | (main, Jan 26 2026, 23:57:06) [Clang 19.1.7 ]",
+  "numpy": "2.2.6",
+  "graph_tool": "2.98 (commit , )",
+  "config": {
+    "DATA_PATH": "/Users/yuanxianglai/PycharmProjects/Exercise/复现PRX/图3/synthenic-brazil_votes_N623_M619.npz",
+    "OUT_BASE_DIR": "out_fig3",
+    "RUN_NAME": null,
+    "SEED": 1,
+    "KFOLDS": 3,
+    "L1_LAMBDAS": [
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0,
+      300.0,
+      1000.0
+    ],
+    "L1_THETA": false,
+    "MCMC_NITER": 3,
+    "MAX_ROUNDS_FULL": 30,
+    "MAX_ROUNDS_CV": 20,
+    "TOL_FULL": 0.01,
+    "TOL_CV": 0.02,
+    "DRAW_NETWORKS": false,
+    "FAST_LAYOUT": true,
+    "CONFIG_HASH": "941fd248f6da"
+  }
+}
